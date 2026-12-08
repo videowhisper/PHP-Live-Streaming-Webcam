@@ -1,7 +1,7 @@
 <meta charset="UTF-8">
 <html>
 	<head>
-		<script src="js/jquery-3.3.1.min.js"></script>	    
+		<script src="js/jquery-3.8.0.min.js"></script>
 		<script src="js/adapter.js"></script>
         <script src="js/vwrtc-playback.js"></script>
 		<style>
